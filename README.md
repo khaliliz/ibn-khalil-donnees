@@ -3,7 +3,7 @@
 Ouvrages de tafsir téléchargés à la demande par l'appli, pour la lecture hors connexion.
 
 - `manifeste.json` : liste des ouvrages, tailles et nombre de versets commentés par sourate.
-- `<ouvrage>/<sourate>.json` : `{ "t": [textes], "i": [index du texte pour chaque verset, -1 si aucun] }`.
+- `<ouvrage>/<sourate>.json.gz` (gzip) : `{ "t": [textes], "i": [index du texte pour chaque verset, -1 si aucun] }`.
 
 Ouvrages : Al-Mukhtasar (français), As-Sa'di, Ibn Kathir, Al-Shanqiti (Adwa' al-Bayan), Al-Qurtubi, At-Tabari.
 
